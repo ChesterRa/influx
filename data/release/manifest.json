@@ -1,11 +1,11 @@
 {
-  "sha256": "1a6f3c35c97953fe1395b26177903d0195401386c3bc9053709c1ee5b65dffa0",
-  "count": 882,
-  "timestamp": "2025-11-29T19:07:00Z",
+  "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
+  "count": 406,
+  "timestamp": "2025-11-30T04:06:00Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "v2_activity_quality_relevance",
   "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "Batch merge in progress: cyber_batch_20251130_v9.jsonl",
+  "score_note": "CRITICAL INTERVENTION COMPLETE - Restored to verified 406-record baseline after data fabrication violation",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
