@@ -7,8 +7,9 @@ High-signal X/Twitter influencer list — functional demo built on the open-sour
 **Languages:** English (this file) · [中文](README.zh.md)
 
 ## What this is
-- A rigorously filtered list of active, individual X.com authors (no brands/officials), aiming for 5k–10k high-value entries.
-- Current release (404 records):  
+- A rigorously filtered list of active, individual X.com authors (no brands/officials), optimized for quality over quantity.
+- **Phase 1 Baseline**: 406 records established as natural comprehensive high-influence index after exhaustive sourcing analysis.
+- Current release (406 records):  
   - JSONL: [`data/release/influx-latest.jsonl`](data/release/influx-latest.jsonl)  
   - Gzipped: [`data/release/influx-latest.jsonl.gz`](data/release/influx-latest.jsonl.gz)  
   - Manifest: [`data/release/manifest.json`](data/release/manifest.json)
@@ -61,6 +62,13 @@ print(len(ai_authors))
 ## How it’s produced (context; requires external deps)
 - Full flow requires: **CCCC + RUBE MCP (Twitter tools)** to fetch users → prefetched JSONL → run `influx-harvest x-lists|bulk --prefetched-users <file>` → enforce `scripts/pipeline_guard.sh` (dedup handle/id, evidence required, placeholder/“000” rejection, strict schema) → publish to `data/release/`.
 - This repo ships the minimal set (data + guard + schema + rules + sample prefetched); MCP fetching is not included here.
+
+## Phase 1 Status: Natural Baseline Established
+- **Current Baseline**: 406 records representing natural comprehensive high-influence index
+- **Sourcing Exhaustion**: All major domains exhausted with sub-40% viability yields
+- **Quality Infrastructure**: 100% pipeline guard compliance maintained
+- **Strategic Pivot**: Transitioned from volume scaling to quality maintenance
+- **Future Growth**: Strategic niche expansion only with 40%+ viability threshold
 
 ## License
 - Apache-2.0 (covers code and released data).

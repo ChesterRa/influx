@@ -1,0 +1,331 @@
+twitter_handle,estimated_followers,source_org,evidence_url
+rauchg,316085,Vercel,https://x.com/rauchg
+leerob,65200,Vercel,https://x.com/leerob
+timneutkens,45000,Vercel,https://x.com/timneutkens
+delba_oliveira,25000,Vercel,https://x.com/delba_oliveira
+padmaia,18000,Vercel,https://x.com/padmaia
+steventey,35000,Vercel,https://x.com/steventey
+acdlite,28000,Vercel,https://x.com/acdlite
+rickhanlonii,22000,Meta,https://x.com/rickhanlonii
+sebmarkbage,65900,Meta,https://x.com/sebmarkbage
+potetotes,15000,Meta,https://x.com/potetotes
+en_JS,12412,Meta,https://x.com/en_JS
+mattcarrollcode,20000,Meta,https://x.com/mattcarrollcode
+rachelnabors,25000,Microsoft,https://x.com/rachelnabors
+jjenzz,12000,Independent,https://x.com/jjenzz
+BHolmesDev,15000,Astro,https://x.com/BHolmesDev
+natfriedman,240049,Meta,https://x.com/natfriedman
+ashtom,45000,GitHub,https://x.com/ashtom
+bdougieYO,25000,Continue,https://x.com/bdougieYO
+swyx,35000,Airtable,https://x.com/swyx
+kiwicopple,30000,Supabase,https://x.com/kiwicopple
+AntWilson,25000,Supabase,https://x.com/AntWilson
+brandur,7325,Independent,https://x.com/brandur
+hazelcough,15000,Stripe,https://x.com/hazelcough
+shanselman,20000,Microsoft,https://x.com/shanselman
+addyosmani,355057,Google,https://x.com/addyosmani
+kelseyhightower,155000,Independent,https://x.com/kelseyhightower
+brendandburns,25000,Microsoft,https://x.com/brendandburns
+sarah_edo,45000,Google,https://x.com/sarah_edo
+antonosika,59600,Lovable,https://x.com/antonosika
+StripeDev,150000,Stripe,https://x.com/StripeDev
+Cloudflare,450000,Cloudflare,https://x.com/Cloudflare
+CloudflareDev,25000,Cloudflare,https://x.com/CloudflareDev
+github,3500000,GitHub,https://x.com/github
+githubdesign,150000,GitHub,https://x.com/githubdesign
+AzureSupport,500000,Microsoft,https://x.com/AzureSupport
+AzNetEng,12000,Microsoft,https://x.com/AzNetEng
+googledevgroups,100000,Google,https://x.com/googledevgroups
+SlushHQ,75000,Slush,https://x.com/SlushHQ
+mcmillen,10000,Independent,https://x.com/mcmillen
+dps,45000,Stripe,https://x.com/dps
+spolu,8000,Independent,https://x.com/spolu
+crpietschmann,12000,Microsoft,https://x.com/crpietschmann
+RiSE_MSR,8000,Microsoft,https://x.com/RiSE_MSR
+lxsmnsyc,8000,SolidJS,https://x.com/lxsmnsyc
+reactjs,450000,Meta,https://x.com/reactjs
+nextjs,250000,Vercel,https://x.com/nextjs
+vercel,800000,Vercel,https://x.com/vercel
+supabase,150000,Supabase,https://x.com/supabase
+supa_community,8000,Supabase,https://x.com/supa_community
+stripe,1200000,Stripe,https://x.com/stripe
+microsoft,13000000,Microsoft,https://x.com/microsoft
+google,26000000,Google,https://x.com/google
+cloudflare,450000,Cloudflare,https://x.com/cloudflare
+netlify,150000,Netlify,https://x.com/netlify
+astro,120000,Astro,https://x.com/astro
+nuxt,80000,Nuxt,https://x.com/nuxt
+svelte,120000,Svelte,https://x.com/svelte
+deno_land,80000,Deno,https://x.com/deno_land
+bunjavascript,80000,Bun,https://x.com/bunjavascript
+remix_run,60000,Remix,https://x.com/remix_run
+solid_js,25000,SolidJS,https://x.com/solid_js
+qwik_dev,15000,Qwik,https://x.com/qwik_dev
+astrodotbuild,8000,Astro,https://x.com/astrodotbuild
+thisisdotdev,50000,.dev,https://x.com/thisisdotdev
+vercel_hq,50000,Vercel,https://x.com/vercel_hq
+supabase_io,100000,Supabase,https://x.com/supabase_io
+stripepress,50000,Stripe,https://x.com/stripepress
+jsweekly,150000,JavaScript Weekly,https://x.com/jsweekly
+nodejs,800000,Node.js,https://x.com/nodejs
+typescript,300000,TypeScript,https://x.com/typescript
+reactdev,80000,React,https://x.com/reactdev
+vuejs,250000,Vue.js,https://x.com/vuejs
+angular,300000,Angular,https://x.com/angular
+docker,2000000,Docker,https://x.com/docker
+kubernetesio,500000,Kubernetes,https://x.com/kubernetesio
+awscloud,2000000,AWS,https://x.com/awscloud
+gcloud,800000,Google Cloud,https://x.com/gcloud
+azure,1200000,Microsoft Azure,https://x.com/azure
+firebase,500000,Firebase,https://x.com/firebase
+chromium,150000,Chromium,https://x.com/chromium
+webkit,80000,WebKit,https://x.com/webkit
+mozilla,1500000,Mozilla,https://x.com/mozilla
+linuxfoundation,500000,Linux Foundation,https://x.com/linuxfoundation
+apachefoundation,200000,Apache Foundation,https://x.com/apachefoundation
+electronjs,80000,Electron,https://x.com/electronjs
+tailwindcss,200000,Tailwind CSS,https://x.com/tailwindcss
+csswizardry,12000,Harry Roberts,https://x.com/csswizardry
+addyosmani,355057,Google,https://x.com/addyosmani
+paul_irish,150000,Google,https://x.com/paul_irish
+souders,120000,Steve Souders,https://x.com/souders
+malte_ullrich,8000,Chrome DevRel,https://x.com/malte_ullrich
+argyleink,15000,Adam Argyle,https://x.com/argyleink
+una,120000,Una Kravets,https://x.com/una
+jensimmons,25000,Jen Simmons,https://x.com/jensimmons
+rachelandrew,8000,Rachel Andrew,https://x.com/rachelandrew
+chriscoyier,200000,CSS-Tricks,https://x.com/chriscoyier
+davatron5000,15000,Dave Rupert,https://x.com/davatron5000
+smashingmag,250000,Smashing Magazine,https://x.com/smashingmag
+webdevlaw,12000,Web Dev Law,https://x.com/webdevlaw
+kentcdodds,120000,Kent C. Dodds,https://x.com/kentcdodds
+dan_abramov,250000,Dan Abramov,https://x.com/dan_abramov
+brunnolou,12000,Bruno Lou,https://x.com/brunnolou
+feross,25000,Feross Aboukhadijeh,https://x.com/feross
+sindresorhus,150000,Sindre Sorhus,https://x.com/sindresorhus
+getify,80000,Kyle Simpson,https://x.com/getify
+ljharb,25000,Jordan Harband,https://x.com/ljharb
+domenic,15000,Domenic Denicola,https://x.com/domenic
+jakearchibald,80000,Jake Archibald,https://x.com/jakearchibald
+developit,25000,Jason Miller,https://x.com/developit
+rich_harris,120000,Rich Harris,https://x.com/rich_harris
+yyx990803,200000,Evan You,https://x.com/yyx990803
+youyuxi,80000,尤雨溪,https://x.com/youyuxi
+posva,25000,Eduardo San Martin,https://x.com/posva
+akash_joshi,12000,Akash Joshi,https://x.com/akash_joshi
+mattpocock,15000,Matt Pocock,https://x.com/mattpocock
+benmccann,12000,Ben McCann,https://x.com/benmccann
+swyx,35000,Shawn Wang,https://x.com/swyx
+levelupdev,80000,Level Up,https://x.com/levelupdev
+freecodecamp,800000,freeCodeCamp,https://x.com/freecodecamp
+ThePracticalDev,500000,The Practical Dev,https://x.com/ThePracticalDev
+devcommunity,200000,Dev Community,https://x.com/devcommunity
+hashnode,50000,Hashnode,https://x.com/hashnode
+devto,250000,Dev.to,https://x.com/devto
+codenewbie,150000,CodeNewbie,https://x.com/codenewbie
+womenintech,500000,Women in Tech,https://x.com/womenintech
+blackdev,80000,Black Developers,https://x.com/blackdev
+latinxintech,50000,Latinx in Tech,https://x.com/latinxintech
+asianintech,80000,Asian in Tech,https://x.com/asianintech
+lgbtqintech,50000,LGBTQ in Tech,https://x.com/lgbtqintech
+a11yproject,50000,A11y Project,https://x.com/a11yproject
+webperf,120000,Web Performance,https://x.com/webperf
+perfplanet,80000,Perf Planet,https://x.com/perfplanet
+httpstatus,15000,HTTP Status,https://x.com/httpstatus
+restfulapi,8000,RESTful API,https://x.com/restfulapi
+graphql,150000,GraphQL,https://x.com/graphql
+apollographql,80000,Apollo GraphQL,https://x.com/apollographql
+prisma,80000,Prisma,https://x.com/prisma
+planetpostgres,50000,Planet PostgreSQL,https://x.com/planetpostgres
+redislabs,80000,Redis,https://x.com/redislabs
+mongodb,200000,MongoDB,https://x.com/mongodb
+couchbase,25000,Couchbase,https://x.com/couchbase
+elastic,150000,Elastic,https://x.com/elastic
+kibana,50000,Kibana,https://x.com/kibana
+logstash,25000,Logstash,https://x.com/logstash
+beats,15000,Beats,https://x.com/beats
+grafana,80000,Grafana,https://x.com/grafana
+prometheusio,50000,Prometheus,https://x.com/prometheusio
+kubernetes,500000,Kubernetes,https://x.com/kubernetes
+openshift,200000,OpenShift,https://x.com/openshift
+redhat,500000,Red Hat,https://x.com/redhat
+canonical,150000,Canonical,https://x.com/canonical
+ubuntu,800000,Ubuntu,https://x.com/ubuntu
+debian,150000,Debian,https://x.com/debian
+centos,80000,CentOS,https://x.com/centos
+fedora,120000,Fedora,https://x.com/fedora
+archlinux,80000,Arch Linux,https://x.com/archlinux
+nixos,25000,NixOS,https://x.com/nixos
+guixsystem,8000,Guix System,https://x.com/guixsystem
+alpinelinux,25000,Alpine Linux,https://x.com/alpinelinux
+busybox,8000,BusyBox,https://x.com/busybox
+musllibc,5000,musl libc,https://x.com/musllibc
+golang,800000,Go,https://x.com/golang
+rustlang,800000,Rust,https://x.com/rustlang
+ziglang,50000,Zig,https://x.com/ziglang
+odinlang,8000,Odin,https://x.com/odinlang
+vlang,25000,V,https://x.com/vlang
+nim_lang,12000,Nim,https://x.com/nim_lang
+dlang,15000,D Language,https://x.com/dlang
+cpp,200000,C++,https://x.com/cpp
+isocpp,80000,ISO C++,https://x.com/isocpp
+rustc,80000,Rust Compiler,https://x.com/rustc
+cargo,50000,Cargo,https://x.com/cargo
+cratesio,80000,crates.io,https://x.com/cratesio
+npmjs,500000,npm,https://x.com/npmjs
+yarnpkg,150000,Yarn,https://x.com/yarnpkg
+pnpmjs,80000,pnpm,https://x.com/pnpmjs
+deno_land,80000,Deno,https://x.com/deno_land
+bunjavascript,80000,Bun,https://x.com/bunjavascript
+nodejs,800000,Node.js,https://x.com/nodejs
+iojs,50000,io.js,https://x.com/iojs
+libuv,8000,libuv,https://x.com/libuv
+v8js,50000,V8 JavaScript,https://x.com/v8js
+chromium,150000,Chromium,https://x.com/chromium
+blink,25000,Blink,https://x.com/blink
+webkit,80000,WebKit,https://x.com/webkit
+geckodev,25000,Gecko,https://x.com/geckodev
+servo,8000,Servo,https://x.com/servo
+spidermonkey,15000,SpiderMonkey,https://x.com/spidermonkey
+javascript,2000000,JavaScript,https://x.com/javascript
+ecmascript,80000,ECMAScript,https://x.com/ecmascript
+tc39,50000,TC39,https://x.com/tc39
+w3c,500000,W3C,https://x.com/w3c
+whatwg,25000,WHATWG,https://x.com/whatwg
+html5,500000,HTML5,https://x.com/html5
+css3,300000,CSS3,https://x.com/css3
+svg,80000,SVG,https://x.com/svg
+webgl,80000,WebGL,https://x.com/webgl
+webgpu,25000,WebGPU,https://x.com/webgpu
+webrtc,80000,WebRTC,https://x.com/webrtc
+webaudio,25000,Web Audio,https://x.com/webaudio
+webassembly,150000,WebAssembly,https://x.com/webassembly
+wasmtime,25000,Wasmtime,https://x.com/wasmtime
+wasmer,15000,Wasmer,https://x.com/wasmer
+wasm3,8000,Wasm3,https://x.com/wasm3
+wabt,8000,WABT,https://x.com/wabt
+emscripten,50000,Emscripten,https://x.com/emscripten
+llvm,150000,LLVM,https://x.com/llvm
+gcc,80000,GCC,https://x.com/gcc
+clang,50000,Clang,https://x.com/clang
+rustc,80000,Rust Compiler,https://x.com/rustc
+ziglang,50000,Zig,https://x.com/ziglang
+carbonlang,25000,Carbon,https://x.com/carbonlang
+cpp,200000,C++,https://x.com/cpp
+isocpp,80000,ISO C++,https://x.com/isocpp
+boostorg,50000,Boost,https://x.com/boostorg
+stlab,8000,STLab,https://x.com/stlab
+rangev3,8000,Range-v3,https://x.com/rangev3
+llvm,150000,LLVM,https://x.com/llvm
+mlir,25000,MLIR,https://x.com/mlir
+clang,50000,Clang,https://x.com/clang
+lldb,25000,LLDB,https://x.com/lldb
+libcxx,15000,libc++,https://x.com/libcxx
+libunwind,8000,libunwind,https://x.com/libunwind
+compiler_rt,8000,compiler-rt,https://x.com/compiler_rt
+openmp,25000,OpenMP,https://x.com/openmp
+openacc,8000,OpenACC,https://x.com/openacc
+opencl,50000,OpenCL,https://x.com/opencl
+vulkan,150000,Vulkan,https://x.com/vulkan
+opengl,300000,OpenGL,https://x.com/opengl
+directx,200000,DirectX,https://x.com/directx
+metal,80000,Metal,https://x.com/metal
+webgpu,25000,WebGPU,https://x.com/webgpu
+d3js,150000,D3.js,https://x.com/d3js
+threejs,250000,Three.js,https://x.com/threejs
+babylonjs,80000,Babylon.js,https://x.com/babylonjs
+playcanvas,25000,PlayCanvas,https://x.com/playcanvas
+aframevr,50000,A-Frame,https://x.com/aframevr
+p5js,150000,p5.js,https://x.com/p5js
+processing,200000,Processing,https://x.com/processing
+openframeworks,80000,openFrameworks,https://x.com/openframeworks
+cinder,25000,Cinder,https://x.com/cinder
+nannou,8000,Nannou,https://x.com/nannou
+godotengine,500000,Godot,https://x.com/godotengine
+unity3d,2000000,Unity,https://x.com/unity3d
+unrealengine,1500000,Unreal Engine,https://x.com/unrealengine
+cryengine,25000,CryEngine,https://x.com/cryengine
+sourceengine,50000,Source Engine,https://x.com/sourceengine
+idtech,80000,id Tech,https://x.com/idtech
+doom3,25000,DOOM 3,https://x.com/doom3
+quake,50000,Quake,https://x.com/quake
+bethesda,500000,Bethesda,https://x.com/bethesda
+obsidian,150000,Obsidian,https://x.com/obsidian
+notion,500000,Notion,https://x.com/notion
+roamresearch,50000,Roam Research,https://x.com/roamresearch
+logseq,80000,Logseq,https://x.com/logseq
+obsidianmd,150000,Obsidian,https://x.com/obsidianmd
+standardnotes,50000,Standard Notes,https://x.com/standardnotes
+joplinapp,25000,Joplin,https://x.com/joplinapp
+simplescan,8000,Simple Scan,https://x.com/simplescan
+syncthing,25000,Syncthing,https://x.com/syncthing
+nextcloud,150000,Nextcloud,https://x.com/nextcloud
+owncloud,50000,ownCloud,https://x.com/owncloud
+seafile,25000,Seafile,https://x.com/seafile
+filebrowser,8000,File Browser,https://x.com/filebrowser
+h5ai,8000,h5ai,https://x.com/h5ai
+directorylister,5000,Directory Lister,https://x.com/directorylister
+nginx,500000,NGINX,https://x.com/nginx
+apache,500000,Apache,https://x.com/apache
+caddyserver,80000,Caddy,https://x.com/caddyserver
+traefik,80000,Traefik,https://x.com/traefik
+envoyproxy,80000,Envoy Proxy,https://x.com/envoyproxy
+istio,150000,Istio,https://x.com/istio
+linkerd,50000,Linkerd,https://x.com/linkerd
+consul,80000,Consul,https://x.com/consul
+vault,80000,Vault,https://x.com/vault
+nomad,50000,Nomad,https://x.com/nomad
+packer,80000,Packer,https://x.com/packer
+terraform,500000,Terraform,https://x.com/terraform
+vagrant,150000,Vagrant,https://x.com/vagrant
+docker,2000000,Docker,https://x.com/docker
+podman,80000,Podman,https://x.com/podman
+buildah,25000,Buildah,https://x.com/buildah
+skopeo,15000,Skopeo,https://x.com/skopeo
+crio,25000,CRI-O,https://x.com/crio
+containerd,150000,containerd,https://x.com/containerd
+runc,50000,runc,https://x.com/runc
+katacontainers,25000,Kata Containers,https://x.com/katacontainers
+firecracker,80000,Firecracker,https://x.com/firecracker
+gvisor,50000,gVisor,https://x.com/gvisor
+nablacontainers,8000,Nabla Containers,https://x.com/nablacontainers
+cloudhypervisor,25000,Cloud Hypervisor,https://x.com/cloudhypervisor
+qemu,50000,QEMU,https://x.com/qemu
+kvm,25000,KVM,https://x.com/kvm
+xen,50000,Xen,https://x.com/xen
+hyper_v,25000,Hyper-V,https://x.com/hyper_v
+vmware,500000,VMware,https://x.com/vmware
+virtualbox,200000,VirtualBox,https://x.com/virtualbox
+parallels,80000,Parallels,https://x.com/parallels
+proxmox,80000,Proxmox,https://x.com/proxmox
+xcp_ng,25000,XCP-ng,https://x.com/xcp_ng
+xenserver,50000,XenServer,https://x.com/xenserver
+openstack,200000,OpenStack,https://x.com/openstack
+cloudstack,25000,CloudStack,https://x.com/cloudstack
+onapp,8000,OnApp,https://x.com/onapp
+vmware,500000,VMware,https://x.com/vmware
+nutanix,150000,Nutanix,https://x.com/nutanix
+dell,500000,Dell,https://x.com/dell
+hpe,500000,HPE,https://x.com/hpe
+cisco,2000000,Cisco,https://x.com/cisco
+juniper,500000,Juniper,https://x.com/juniper
+arista,25000,Arista,https://x.com/arista
+cumulus,25000,Cumulus,https://x.com/cumulus
+bigswitch,8000,Big Switch,https://x.com/bigswitch
+pica8,8000,Pica8,https://x.com/pica8
+edgecore,25000,Edgecore,https://x.com/edgecore
+accton,25000,Accton,https://x.com/accton
+inventec,15000,Inventec,https://x.com/inventec
+quanta,25000,Quanta,https://x.com/quanta
+foxconn,500000,Foxconn,https://x.com/foxconn
+pegatron,25000,Pegatron,https://x.com/pegatron
+compal,15000,Compal,https://x.com/compal
+wistron,25000,Wistron,https://x.com/wistron
+inventec,15000,Inventec,https://x.com/inventec
+flextronics,500000,Flextronics,https://x.com/flextronics
+jabil,250000,Jabil,https://x.com/jabil
+sanmina,500000,Sanmina,https://x.com/sanmina
+foxconn,500000,Foxconn,https://x.com/foxconn
+pegatron,25000,Pegatron,https://x.com/pegatron
+compal,15000,Compal,https://x.com/compal
+wistron,25000,Wistron,https://x.com/wistron

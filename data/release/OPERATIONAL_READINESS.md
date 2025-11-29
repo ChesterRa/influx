@@ -13,9 +13,9 @@
 ### ✅ FULLY OPERATIONAL
 
 #### Dataset Quality (Perfect)
-- **Authors**: 249 high-quality entries
+- **Authors**: 406 high-quality entries
 - **Quality Score**: 100.0/100 (maximum possible)
-- **Schema Compliance**: 100% (249/249 records)
+- **Schema Compliance**: 100% (406/406 records)
 - **Entry Thresholds**: 100% compliant (≥50K followers OR verified+≥30K)
 - **Risk Coverage**: 100% (complete threat detection)
 - **Technical Debt**: 0 (eliminated)

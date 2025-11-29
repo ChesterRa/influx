@@ -1,0 +1,14 @@
+{
+  "count": 18,
+  "created_at": "2025-11-29T04:23:00Z",
+  "source": "rube_mcp_clean_scaling",
+  "description": "Clean individual developer accounts - zero brand tolerance execution",
+  "quality_gates": {
+    "zero_brand_tolerance": true,
+    "individual_accounts_only": true,
+    "url_based_evidence": true,
+    "min_followers": 1000,
+    "viability_threshold": 25
+  },
+  "sha256": "24dea919bd1ddb7bb1cd3725c148aba44078dfc9a6471f62a6298851815ac7c1"
+}

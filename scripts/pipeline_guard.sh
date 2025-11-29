@@ -103,8 +103,26 @@ institutional_accounts = []
 for item in data:
     is_official = item.get('is_official', False)
     verified = item.get('verified', '')
-    if is_official or verified == 'org':
-        institutional_accounts.append((item.get('handle'), is_official, verified))
+    description = item.get('description', '').lower()
+    # Check for official/brand language in description - comprehensive pattern matching
+    institutional_keywords = [
+        'official', 'brand', 'corporate', 'company', 'enterprise', 'business',
+        'organization', 'organisation', 'institute', 'institution', 'agency',
+        'authority', 'foundation', 'association', 'group', 'team'
+    ]
+    has_institutional_keyword = any(keyword in description for keyword in institutional_keywords)
+    # Also check if description explicitly mentions account type
+    account_patterns = [
+        r'\bofficial (account|handle|profile)\b',
+        r'\b(brand| corporate| company) (account| handle| profile)\b',
+        r'\b(official|brand|corporate) (?:@|\b)\w+\b',
+        r'^(official|brand|corporate)\b',
+    ]
+    import re
+    matches_pattern = any(re.search(pattern, description, re.IGNORECASE) for pattern in account_patterns)
+
+    if is_official or verified == 'org' or (has_institutional_keyword and matches_pattern):
+        institutional_accounts.append((item.get('handle'), is_official, verified, description[:50]))
 if institutional_accounts:
     print(f"ERROR: institutional/official accounts detected (brand/institutional/organization), count={len(institutional_accounts)}, sample={institutional_accounts[:5]}", file=sys.stderr)
     sys.exit(1)
@@ -139,7 +157,7 @@ if missing_evidence:
 # Provenance hash validation - prevent empty provenance_hash
 empty_provenance = []
 for item in data:
-    prov_hash = item.get('provenance_hash', '')
+    prov_hash = item.get('meta', {}).get('provenance_hash', '') or item.get('provenance_hash', '')
     if not prov_hash or prov_hash == '':
         empty_provenance.append(item.get('handle'))
 if empty_provenance:

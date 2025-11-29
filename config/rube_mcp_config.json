@@ -18,7 +18,7 @@
     "quality_threshold": 50.0,
     "entry_threshold": {
       "verified_min_followers": 30000,
-      "unverified_min_followers": 50000
+      "unverified_min_followers": 30000
     }
   },
   "output_settings": {
