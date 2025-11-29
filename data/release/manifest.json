@@ -1,11 +1,11 @@
 {
   "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
   "count": 406,
-  "timestamp": "2025-11-29T22:30:00Z",
+  "timestamp": "2025-11-30T02:36:00Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "v2_activity_quality_relevance",
   "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "CRITICAL FOREMAN INTERVENTION: Removed 35 fake placeholder IDs, restored 406-record baseline",
+  "score_note": "CRITICAL INTERVENTION: Restored 406-record baseline after data fabrication detection",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
