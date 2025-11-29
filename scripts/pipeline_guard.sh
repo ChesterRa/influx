@@ -26,7 +26,8 @@ from pathlib import Path
 input_path = Path(sys.argv[1])
 man_path = Path(sys.argv[2])
 
-PLACEHOLDER_PREFIX = '1234567890000000'
+# Multiple placeholder patterns to detect different fake ID formats
+PLACEHOLDER_PATTERNS = ('1234567890000000', '20000000000000000', '0000000000000000')
 MOCK_PREFIXES = ('test_', 'mock_', 'fixture_', 'sample_', 'tmp_')
 
 data = [json.loads(line) for line in input_path.read_text().splitlines() if line.strip()]
@@ -46,9 +47,13 @@ if dup_ids:
     sys.exit(1)
 
 # Placeholder / non-numeric IDs
-fake_ids = [item.get('id') for item in data if str(item.get('id','')).startswith(PLACEHOLDER_PREFIX) or not str(item.get('id','')).isdigit()]
+fake_ids = []
+for item in data:
+    item_id = str(item.get('id',''))
+    if not item_id.isdigit() or any(item_id.startswith(pattern) for pattern in PLACEHOLDER_PATTERNS):
+        fake_ids.append(item.get('id'))
 if fake_ids:
-    print(f"ERROR: detected placeholder/non-numeric ids (prefix {PLACEHOLDER_PREFIX}), count={len(fake_ids)}; aborting", file=sys.stderr)
+    print(f"ERROR: detected placeholder/non-numeric ids, count={len(fake_ids)}, sample={fake_ids[:5]}; aborting", file=sys.stderr)
     sys.exit(1)
 
 # Twitter ID length validation (64-bit integer max 19 digits)
