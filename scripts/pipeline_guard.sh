@@ -98,6 +98,17 @@ if placeholder_urls:
     print(f"ERROR: placeholder URLs detected in profile field, count={len(placeholder_urls)}, sample={placeholder_urls[:5]}", file=sys.stderr)
     sys.exit(1)
 
+# Institutional/official account detection - exclude brand/official/institutional accounts
+institutional_accounts = []
+for item in data:
+    is_official = item.get('is_official', False)
+    verified = item.get('verified', '')
+    if is_official or verified == 'org':
+        institutional_accounts.append((item.get('handle'), is_official, verified))
+if institutional_accounts:
+    print(f"ERROR: institutional/official accounts detected (brand/institutional/organization), count={len(institutional_accounts)}, sample={institutional_accounts[:5]}", file=sys.stderr)
+    sys.exit(1)
+
 # Schema drift detection - metrics_30d is deprecated in favor of ext.activity_metrics
 schema_drift = []
 for item in data:
@@ -171,7 +182,7 @@ ms = manifest.get('sha256')
 if ms and ms != sha:
     print(f"ERROR: manifest sha256 mismatch {ms} != {sha}", file=sys.stderr)
     sys.exit(1)
-print(f"OK: dup_handles=0, dup_ids=0, placeholder_ids=0, mock_handles=0, long_ids=0, placeholder_urls=0, provenance_hash_ok, evidence_ok, domain_limits_ok, count={len(data)}, sha256 matches manifest {sha}")
+print(f"OK: dup_handles=0, dup_ids=0, placeholder_ids=0, mock_handles=0, long_ids=0, placeholder_urls=0, institutional_accounts=0, provenance_hash_ok, evidence_ok, domain_limits_ok, count={len(data)}, sha256 matches manifest {sha}")
 PY
 
 # Strict validation

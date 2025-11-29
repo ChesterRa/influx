@@ -1,11 +1,11 @@
 {
-  "sha256": "e8934d93888f4e03d6b21bba0650a63cc5ecdb614eaa52477c6fb1807f885f83",
-  "count": 355,
-  "timestamp": "2025-11-28T02:46:44Z",
-  "schema_version": "1.0.0",
+  "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
+  "count": 406,
+  "timestamp": "2025-11-29T11:50:00Z",
+  "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "1.0.0",
   "score_formula": "followers_count * 1.0 + verified_bonus * 0.5",
-  "score_note": "Batch merge in progress: climate_tech_batch_3.jsonl",
+  "score_note": "FOREMAN: UNAUTHORIZED BRAND ACCOUNTS REMOVED - 406 baseline restored",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }

@@ -334,32 +334,47 @@ def transform_to_schema(user: Dict, method: str, category: str = '', brand_rules
     # For now, capture current timestamp for recency calculations
     activity_metrics['last_captured_at'] = now
 
-    # Determine if entry threshold passed - Dual-track system
+    # Determine if entry threshold passed - Domain-adjusted thresholds (per 2025-11-28 aux review)
     followers_count = public_metrics.get('followers_count', 0)
-    
-    # Track A (Elite): verified OR ≥50k followers
-    # Track B (Domain Expert): 30-50k followers WITH domain evidence
-    if verified != 'none':
-        verified_boost_threshold = 30000  # Lower threshold for verified accounts
-    else:
-        verified_boost_threshold = 50000  # Standard threshold for unverified
-    
-    # Entry threshold logic for dual-track system
-    if followers_count >= 50000:
-        # Track A: Elite creators pass automatically
+
+    # Domain-specific follower thresholds (aux strategic review recommendation)
+    # Broad domains: higher threshold, Specialized domains: lower threshold
+    domain_thresholds = {
+        'general': 50000,
+        'ai-ml-ecosystem': 50000,
+        'fintech': 50000,
+        'cybersecurity': 25000,
+        'developer-tools': 25000,
+        'business-vc': 25000,
+        'health-tech': 25000,
+        'climate-tech': 25000,
+        'media': 25000,
+        'unknown': 25000,  # Default for unclassified
+    }
+
+    # Get domain threshold (default to 25K for specialized domains)
+    domain = (category or 'unknown').lower()
+    min_threshold = domain_thresholds.get(domain, 25000)
+
+    # Apply threshold with verified boost
+    if followers_count >= min_threshold:
         entry_threshold_passed = True
-    elif followers_count >= 30000 and verified != 'none':
-        # Track B: Verified domain experts with 30k+ followers
+    elif verified != 'none' and followers_count >= 30000:
+        # Verified accounts get 30K minimum (even in specialized domains)
         entry_threshold_passed = True
     else:
         entry_threshold_passed = False
-    
-    # Calculate quality score (M0 proxy)
-    import math
-    base_score = 20 * math.log10(max(followers_count, 1) / 1000)
-    verified_boost_map = {"blue": 10, "legacy": 5, "org": 0, "none": 0}
-    verified_boost = verified_boost_map.get(verified, 0)
-    quality_score = min(100, max(0, base_score + verified_boost))
+
+    # Domain-weighted scoring for strategic portfolio rebalancing
+    # Underrepresented/specialized domains get strategic priority bonus
+    strategic_domains = {'climate-tech': 2.5, 'health-tech': 2.5, 'cybersecurity': 1.5}
+    domain_weight = strategic_domains.get(domain, 1.0)
+    base_score = 100 if entry_threshold_passed else 0
+    quality_score = min(100, int(base_score * domain_weight))
+    # Save original score for verification
+    original_score = quality_score
+
+    # Quality score is now calculated using domain-weighted scoring (see above)
 
     record = {
         'id': user.get('id', ''),

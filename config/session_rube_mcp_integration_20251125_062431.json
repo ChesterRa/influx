@@ -1,0 +1,66 @@
+{
+  "session_id": "rube_mcp_integration_20251125_062431",
+  "workflow_type": "rube_mcp_integration",
+  "created_at": "2025-11-25T06:24:31.404776+00:00",
+  "status": "completed",
+  "stats": {
+    "total_handles": 14,
+    "processed_handles": 14,
+    "successful_fetches": 0,
+    "failed_fetches": 1,
+    "authors_added": 0
+  },
+  "batches": [
+    {
+      "batch_id": "batch_001",
+      "handles": [
+        "samcurry",
+        "stok",
+        "albinowax",
+        "orangetw",
+        "madhuakula",
+        "Ben11ke",
+        "gynvael",
+        "nahamsec",
+        "jhaddix",
+        "intigrity",
+        "jobertabma",
+        "gerbenjavado",
+        "malwaretech",
+        "thegrugq"
+      ],
+      "categories": {
+        "samcurry": "cybersecurity_expansion_new",
+        "stok": "cybersecurity_expansion_new",
+        "albinowax": "cybersecurity_expansion_new",
+        "orangetw": "cybersecurity_expansion_new",
+        "madhuakula": "cybersecurity_expansion_new",
+        "Ben11ke": "cybersecurity_expansion_new",
+        "gynvael": "cybersecurity_expansion_new",
+        "nahamsec": "cybersecurity_expansion_new",
+        "jhaddix": "cybersecurity_expansion_new",
+        "intigrity": "cybersecurity_expansion_new",
+        "jobertabma": "cybersecurity_expansion_new",
+        "gerbenjavado": "cybersecurity_expansion_new",
+        "malwaretech": "cybersecurity_expansion_new",
+        "thegrugq": "cybersecurity_expansion_new"
+      },
+      "handle_count": 14,
+      "result": {
+        "batch_id": "batch_001",
+        "success": false,
+        "error": "RUBE MCP execution failed: Traceback (most recent call last):\n  File \"<string>\", line 4, in <module>\nModuleNotFoundError: No module named 'rube_RUBE_MULTI_EXECUTE_TOOL'\n",
+        "handle_count": 14,
+        "users_processed": 0,
+        "users_passed": 0,
+        "processing_time": 0.019005775451660156
+      },
+      "completed_at": "2025-11-25T06:24:31.424870+00:00"
+    }
+  ],
+  "memory": {
+    "twitter": [],
+    "github": []
+  },
+  "completed_at": "2025-11-25T06:24:31.425720+00:00"
+}

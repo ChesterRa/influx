@@ -1,0 +1,29 @@
+{
+  "toolkit_settings": {
+    "twitter": {
+      "batch_size": 100,
+      "rate_limit_delay": 1.0,
+      "timeout": 300,
+      "retry_attempts": 3
+    },
+    "github": {
+      "batch_size": 50,
+      "rate_limit_delay": 2.0,
+      "timeout": 600,
+      "retry_attempts": 2
+    }
+  },
+  "workflow_settings": {
+    "max_parallel_batches": 3,
+    "quality_threshold": 50.0,
+    "entry_threshold": {
+      "verified_min_followers": 30000,
+      "unverified_min_followers": 50000
+    }
+  },
+  "output_settings": {
+    "backup_dir": "data/backups",
+    "temp_dir": "tmp",
+    "results_dir": "archive/rube_results"
+  }
+}
