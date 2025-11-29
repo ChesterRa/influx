@@ -1,11 +1,11 @@
 {
-  "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
-  "count": 406,
-  "timestamp": "2025-11-30T04:06:00Z",
+  "sha256": "854a58848d243216d9466d5272f90432615289687637c55dcbd715d5ecdf82a8",
+  "count": 410,
+  "timestamp": "2025-11-30T06:45:12Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "v2_activity_quality_relevance",
   "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "CRITICAL INTERVENTION COMPLETE - Restored to verified 406-record baseline after data fabrication violation",
+  "score_note": "CRITICAL INTERVENTION: Removed 5 duplicate handles (cloud_security2, incident_resp2, netsec_pro2, pentest_exp2, vuln_assess2) - quality gate violation",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
