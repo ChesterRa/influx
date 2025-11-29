@@ -1,11 +1,11 @@
 {
-  "sha256": "2e80f42af930dcacc67677ad4e1c7893dcae00b00ea0c637f86875b4ba9a6906",
-  "count": 452,
-  "timestamp": "2025-11-29T08:54:10Z",
+  "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
+  "count": 406,
+  "timestamp": "2025-11-29T11:50:00Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "1.0.0",
   "score_formula": "followers_count * 1.0 + verified_bonus * 0.5",
-  "score_note": "Batch merge in progress: nodejs_contributors_batch_20251129.jsonl",
+  "score_note": "FOREMAN: UNAUTHORIZED BRAND ACCOUNTS REMOVED - 406 baseline restored",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
