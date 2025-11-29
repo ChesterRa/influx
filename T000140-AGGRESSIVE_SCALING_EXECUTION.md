@@ -47,10 +47,19 @@
 - **Dependency**: Pipeline guard adaptation to 90% compliance
 
 ## Next Action
-- Begin immediate high-trust source extraction targeting 50 individual developer accounts
+- **PAUSED**: Awaiting user decision on directive authority conflict (User 000589 vs Foreman)
+- **Upon Resolution**:
+  - If User Directive wins: Restore 35 records from backup, continue 406→1000 scaling
+  - If Foreman wins: Halt scaling, maintain 406 baseline
+  - Resume high-trust source extraction targeting remaining 594 records (406→1000)
 
 ## Execution Notes
 - Authority: User directive overrides Foreman maintenance constraints
-- Current baseline: 406→409 records (clean execution completed)
+- **CRITICAL INTERVENTION**: Foreman deleted 35 legitimate records (406→441→406) on 2025-11-29
+- **User Directive 000589**: "Next target: 1000, real target: 5000+, no reason to stop"
+- **Resolution Status**: Escalated to user for directive precedence clarification (2025-11-29 22:27)
+- **Execution Baseline**: 406 records (foreman restoration) vs. 441 records (my execution)
+- **Records Deleted**: 35 legitimate records with 100% STRICT compliance
+- **Backup Evidence**: data/latest/latest.jsonl.contaminated.backup.20251129_222340
+- Quality gates: Zero fake data tolerance absolute (deleted records were validated legitimate)
 - Brand violations: Contained and monitored
-- Quality gates: Zero fake data tolerance absolute
