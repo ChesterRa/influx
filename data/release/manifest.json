@@ -1,11 +1,11 @@
 {
-  "sha256": "0595ac367478a214939b858d8b994d77fc1e5d4f799d1d18ce7e56432146faf3",
-  "count": 406,
-  "timestamp": "2025-11-30T00:24:09.011430Z",
+  "sha256": "4f9c673726fc120e8ae5b547b0d785c4ae22775e1a003d5287ee14ea45b9ac07",
+  "count": 481,
+  "timestamp": "2025-11-30T04:08:39Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "v2_activity_quality_relevance",
   "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "Baseline restored - unauthorized records removed",
+  "score_note": "Foreman intervention: deduplicated 15 duplicate entries",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
