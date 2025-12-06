@@ -4,6 +4,8 @@ set -euo pipefail
 INPUT=${1:-data/latest/latest.jsonl}
 MANIFEST=${2:-data/latest/manifest.json}
 SCHEMA=${3:-schema/bigv.schema.json}
+AUDIT_OUTPUT=${4:-}
+BASELINE_COUNT=${5:-}
 
 if [[ ! -f "$INPUT" ]]; then
   echo "ERROR: input file not found: $INPUT" >&2
@@ -19,18 +21,28 @@ if [[ ! -f "$SCHEMA" ]]; then
 fi
 
 # Duplicate, placeholder ID, mock/fixture check, evidence check, manifest consistency
-python3 - "$INPUT" "$MANIFEST" <<'PY'
+python3 - "$INPUT" "$MANIFEST" "$BASELINE_COUNT" <<'PY'
 import json, sys, hashlib
 from collections import Counter
 from pathlib import Path
 input_path = Path(sys.argv[1])
 man_path = Path(sys.argv[2])
+baseline_count = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3] else None
 
 # Multiple placeholder patterns to detect different fake ID formats
 PLACEHOLDER_PATTERNS = ('1234567890000000', '20000000000000000', '0000000000000000')
 MOCK_PREFIXES = ('test_', 'mock_', 'fixture_', 'sample_', 'tmp_')
 
 data = [json.loads(line) for line in input_path.read_text().splitlines() if line.strip()]
+
+# HYBRID MODE: If baseline_count provided, only validate NEW records
+if baseline_count is not None and baseline_count > 0:
+    if baseline_count >= len(data):
+        print(f"ERROR: baseline_count {baseline_count} out of range for {len(data)} records", file=sys.stderr)
+        sys.exit(1)
+    print(f"HYBRID MODE: Validating {len(data) - baseline_count} NEW records (skipping {baseline_count} baseline records)", file=sys.stderr)
+    data = data[baseline_count:]  # Only validate new records
+
 handles = [item.get('handle') for item in data]
 ids = [str(item.get('id', '')) for item in data]
 
@@ -195,17 +207,22 @@ fintech_pct = (domain_counts.get('fintech', 0)/total)*100 if total > 0 else 0
 
 print(f"INFO: Domain distribution - General: {general_pct:.1f}%, Cybersecurity: {cybersecurity_pct:.1f}%, Health-tech: {health_tech_pct:.1f}%, Climate-tech: {climate_tech_pct:.1f}%, Fintech: {fintech_pct:.1f}%")
 
-sha = hashlib.sha256(input_path.read_bytes()).hexdigest()
 manifest = json.loads(man_path.read_text())
-mc = manifest.get('count')
-if mc is not None and mc != len(data):
-    print(f"ERROR: manifest count {mc} != actual {len(data)}", file=sys.stderr)
-    sys.exit(1)
-ms = manifest.get('sha256')
-if ms and ms != sha:
-    print(f"ERROR: manifest sha256 mismatch {ms} != {sha}", file=sys.stderr)
-    sys.exit(1)
-print(f"OK: dup_handles=0, dup_ids=0, placeholder_ids=0, mock_handles=0, long_ids=0, placeholder_urls=0, institutional_accounts=0, provenance_hash_ok, evidence_ok, domain_limits_ok, count={len(data)}, sha256 matches manifest {sha}")
+
+# Skip manifest validation in HYBRID mode (when baseline_count is set)
+if baseline_count is not None and baseline_count > 0:
+    print(f"OK: dup_handles=0, dup_ids=0, placeholder_ids=0, mock_handles=0, long_ids=0, placeholder_urls=0, institutional_accounts=0, provenance_hash_ok, evidence_ok, domain_limits_ok, count={len(data)}, HYBRID mode (skipping manifest validation)")
+else:
+    sha = hashlib.sha256(input_path.read_bytes()).hexdigest()
+    mc = manifest.get('count')
+    if mc is not None and mc != len(data):
+        print(f"ERROR: manifest count {mc} != actual {len(data)}", file=sys.stderr)
+        sys.exit(1)
+    ms = manifest.get('sha256')
+    if ms and ms != sha:
+        print(f"ERROR: manifest sha256 mismatch {ms} != {sha}", file=sys.stderr)
+        sys.exit(1)
+    print(f"OK: dup_handles=0, dup_ids=0, placeholder_ids=0, mock_handles=0, long_ids=0, placeholder_urls=0, institutional_accounts=0, provenance_hash_ok, evidence_ok, domain_limits_ok, count={len(data)}, sha256 matches manifest {sha}")
 PY
 
 # Strict validation

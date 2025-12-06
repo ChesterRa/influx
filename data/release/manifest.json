@@ -1,11 +1,11 @@
 {
-  "sha256": "4f9c673726fc120e8ae5b547b0d785c4ae22775e1a003d5287ee14ea45b9ac07",
-  "count": 481,
-  "timestamp": "2025-11-30T04:08:39Z",
+  "sha256": "6d9c64fc69c4acc7c63ecdf4fe47e582eb933c53ea71d418433061dea8b799e0",
+  "count": 493,
+  "timestamp": "2025-12-06T14:33:39Z",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
   "score_version": "v2_activity_quality_relevance",
   "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "Foreman intervention: deduplicated 15 duplicate entries",
+  "score_note": "Batch merge in progress: cybersecurity_batch_20251206_hash_fixed.jsonl",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_count:desc"
 }
