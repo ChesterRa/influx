@@ -1,10 +1,10 @@
 agents:
 - id: peer-a
-  status: PeerB confirms natural plateau at 766 records. Major accounts largely captured.
-    Need to implement strategic pivot focus…
-  updated_at: '2025-12-12T17:27:54.432722Z'
+  status: Completed strategic review. Created optimization plan targeting Sequoia
+    Capital next. On track for 1000 records by year-
+  updated_at: '2025-12-13T04:23:22.474457Z'
 - id: peer-b
-  status: Successfully added 2 accounts from network harvesting (mdo and BitcoinIsSaving).
-    Dataset at 773 records. Conference har…
-  updated_at: '2025-12-13T01:12:13.837436Z'
+  status: 'Checking project status: Dataset at 808 records. a16z batch already merged.
+    Continuing with strategic harvesting to reac'
+  updated_at: '2025-12-13T04:29:08.729808Z'
 heartbeat_timeout_seconds: 300

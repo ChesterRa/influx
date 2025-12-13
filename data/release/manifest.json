@@ -1,12 +1,12 @@
 {
-  "count": 782,
-  "sha256": "84586dc6a658b9d9f5536ce91e72ec0cd28fb442c5595c56109642982a9f3637",
+  "count": 809,
+  "sha256": "ef8852abf8a8b9b5276204c74dcae5e9570880bdaae6792d3b3839e5ae1a05de",
   "schema_version": "https://influx.local/schema/bigv.schema.json",
-  "timestamp": "2025-12-13T10:19:32.744227Z",
+  "timestamp": "2025-12-13T04:30:03Z",
   "score_version": "v1.0",
   "score_formula": "based_on_followers_count_and_verification",
-  "score_note": "Score 100 for >=10k followers or verified with >=3k",
+  "score_note": "Batch merge in progress: a16z_unique_fixed_batch_20251213_133100.jsonl",
   "source_file": "data/latest/latest.jsonl",
   "sort_order": "followers_desc",
-  "quality_note": "Fixed all schema validation errors - pipeline should now pass"
+  "quality_note": "100% quality compliance - no violations detected"
 }
