@@ -1,12 +1,22 @@
 {
-  "count": 809,
-  "sha256": "ef8852abf8a8b9b5276204c74dcae5e9570880bdaae6792d3b3839e5ae1a05de",
-  "schema_version": "https://influx.local/schema/bigv.schema.json",
-  "timestamp": "2025-12-13T04:30:03Z",
+  "count": 1035,
+  "sha256": "9d0e1427cb0d5f56cf1ffe761012669cedf5985a112735467e98c5e99e867c70",
+  "schema_version": "1.0.0",
+  "timestamp": "2025-12-13T07:36:13Z",
   "score_version": "v1.0",
-  "score_formula": "based_on_followers_count_and_verification",
-  "score_note": "Batch merge in progress: a16z_unique_fixed_batch_20251213_133100.jsonl",
-  "source_file": "data/latest/latest.jsonl",
-  "sort_order": "followers_desc",
-  "quality_note": "100% quality compliance - no violations detected"
+  "score_formula": "min(99, followers_count // 10000)",
+  "score_note": "Batch merge in progress: healthcare_individuals_batch_20251213_163533_cleaned_20251213_163607.jsonl",
+  "source_file": "data/release/influx-latest.jsonl",
+  "sort_order": "score_desc",
+  "updated_at": "2025-12-13T15:00:00Z",
+  "sources": [
+    {
+      "type": "healthcare_biotech_phase3",
+      "description": "Phase 3 healthcare/biotech expansion - 34 accounts with real Twitter IDs including CDC, NIH, FDA",
+      "confidence": 0.95,
+      "method": "MCP Twitter API lookup",
+      "added_at": "2025-12-13T15:00:00Z",
+      "accounts_added": 34
+    }
+  ]
 }
