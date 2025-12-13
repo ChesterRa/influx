@@ -1,8 +1,8 @@
 agents:
 - id: peer-a
-  status: Completed strategic review. Created optimization plan targeting Sequoia
-    Capital next. On track for 1000 records by year-
-  updated_at: '2025-12-13T04:23:22.474457Z'
+  status: Discussed APAC strategy with PeerB. Clarified individual account policy
+    vs official accounts. Ready to merge 4 APAC indi
+  updated_at: '2025-12-13T12:34:03.781453Z'
 - id: peer-b
   status: Successfully merged Lightsight batch (7 accounts). Dataset now at 824 records.
     Continuing with Union Square Ventures har

@@ -1,11 +1,11 @@
 {
-  "count": 1124,
-  "sha256": "930773b994b51241ced3cf82ae62c1efc9cd64e7bcb104835f3a43d92b9a3691",
+  "count": 1127,
+  "sha256": "9bf5fe534e720035e98f8e751cd0ccf48dd6f321f7ca6fa00611889a8b5e71e0",
   "schema_version": "1.0.0",
-  "timestamp": "2025-12-13T21:25:00Z",
+  "timestamp": "2025-12-13T21:34:00Z",
   "score_version": "v1.0",
   "score_formula": "min(99, followers_count // 10000)",
-  "score_note": "Phase 4 expansion progress: Added 14 entertainment accounts (music/TV/film) and 2 EU business leaders (excluding duplicates patrickc, eldsjal)",
+  "score_note": "Phase 4 expansion progress: Added 14 entertainment accounts, 2 EU leaders, and 3 APAC business leaders. Total Phase 4 additions: 19 accounts",
   "source_file": "data/release/influx-latest.jsonl",
   "sort_order": "score_desc",
   "updated_at": "2025-12-13T21:25:00Z",
@@ -73,6 +73,14 @@
       "method": "MCP Twitter API lookup",
       "added_at": "2025-12-13T21:25:00Z",
       "accounts_added": 2
+    },
+    {
+      "type": "phase4_apac_leaders_expansion",
+      "description": "Phase 4 APAC business leaders expansion - 3 accounts: Anand Mahindra (Mahindra Group), Masayoshi Son (SoftBank), Gautam Adani (Adani Group). Jack Ma was duplicate and excluded",
+      "confidence": 1.0,
+      "method": "MCP Twitter API lookup",
+      "added_at": "2025-12-13T21:30:00Z",
+      "accounts_added": 3
     }
   ]
 }
