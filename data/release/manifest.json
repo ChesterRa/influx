@@ -1,22 +1,62 @@
 {
-  "count": 1035,
-  "sha256": "9d0e1427cb0d5f56cf1ffe761012669cedf5985a112735467e98c5e99e867c70",
+  "count": 1109,
+  "sha256": "ff7d6e0aae014dd501777da2050f088179f189beeb5f9d234fd15f2baa056361",
   "schema_version": "1.0.0",
-  "timestamp": "2025-12-13T07:36:13Z",
+  "timestamp": "2025-12-13T08:01:45Z",
   "score_version": "v1.0",
   "score_formula": "min(99, followers_count // 10000)",
-  "score_note": "Batch merge in progress: healthcare_individuals_batch_20251213_163533_cleaned_20251213_163607.jsonl",
+  "score_note": "Climate-tech batch merged: climate_tech_batch_20251213_170145.jsonl - 18 climate leaders",
   "source_file": "data/release/influx-latest.jsonl",
   "sort_order": "score_desc",
-  "updated_at": "2025-12-13T15:00:00Z",
+  "updated_at": "2025-12-13T18:05:00Z",
   "sources": [
     {
       "type": "healthcare_biotech_phase3",
-      "description": "Phase 3 healthcare/biotech expansion - 34 accounts with real Twitter IDs including CDC, NIH, FDA",
+      "description": "Phase 3 healthcare/biotech expansion - 41 accounts with real Twitter IDs including CDC, NIH, FDA",
       "confidence": 0.95,
       "method": "MCP Twitter API lookup",
       "added_at": "2025-12-13T15:00:00Z",
-      "accounts_added": 34
+      "accounts_added": 41
+    },
+    {
+      "type": "vc_networks_phase3",
+      "description": "Phase 3 VC networks expansion - 16 top-tier accounts including Elon Musk, Sam Altman, Naval Ravikant",
+      "confidence": 1.0,
+      "method": "VC network harvesting",
+      "added_at": "2025-12-13T15:00:00Z",
+      "accounts_added": 16
+    },
+    {
+      "type": "ai_researchers_phase3",
+      "description": "Phase 3 AI researchers expansion - 15 AI leaders including Yann LeCun, Andrew Ng, Andrej Karpathy",
+      "confidence": 1.0,
+      "method": "AI researcher harvesting",
+      "added_at": "2025-12-13T15:00:00Z",
+      "accounts_added": 15
+    },
+    {
+      "type": "european_tech_phase3",
+      "description": "Phase 3 European expansion - 17 tech leaders from London, Berlin, Paris, Stockholm, and other hubs",
+      "confidence": 1.0,
+      "method": "European tech harvesting",
+      "added_at": "2025-12-13T15:00:00Z",
+      "accounts_added": 17
+    },
+    {
+      "type": "climate_tech_phase3",
+      "description": "Phase 3 climate-tech expansion - 18 climate leaders including Bill Gates, Breakthrough Energy, Climeworks",
+      "confidence": 1.0,
+      "method": "Climate-tech harvesting",
+      "added_at": "2025-12-13T15:00:00Z",
+      "accounts_added": 18
+    },
+    {
+      "type": "phase3_healthcare_expansion",
+      "description": "Phase 3 healthcare expansion - 23 accounts including Mayo Clinic, Pfizer, GSK, NHS",
+      "confidence": 0.95,
+      "method": "MCP Twitter API lookup",
+      "added_at": "2025-12-13T17:25:00Z",
+      "accounts_added": 19
     }
   ]
 }
