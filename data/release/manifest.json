@@ -1,14 +1,14 @@
 {
-  "count": 1109,
-  "sha256": "ff7d6e0aae014dd501777da2050f088179f189beeb5f9d234fd15f2baa056361",
+  "count": 1124,
+  "sha256": "930773b994b51241ced3cf82ae62c1efc9cd64e7bcb104835f3a43d92b9a3691",
   "schema_version": "1.0.0",
-  "timestamp": "2025-12-13T08:01:45Z",
+  "timestamp": "2025-12-13T21:25:00Z",
   "score_version": "v1.0",
   "score_formula": "min(99, followers_count // 10000)",
-  "score_note": "Climate-tech batch merged: climate_tech_batch_20251213_170145.jsonl - 18 climate leaders",
+  "score_note": "Phase 4 expansion progress: Added 14 entertainment accounts (music/TV/film) and 2 EU business leaders (excluding duplicates patrickc, eldsjal)",
   "source_file": "data/release/influx-latest.jsonl",
   "sort_order": "score_desc",
-  "updated_at": "2025-12-13T18:05:00Z",
+  "updated_at": "2025-12-13T21:25:00Z",
   "sources": [
     {
       "type": "healthcare_biotech_phase3",
@@ -57,6 +57,22 @@
       "method": "MCP Twitter API lookup",
       "added_at": "2025-12-13T17:25:00Z",
       "accounts_added": 19
+    },
+    {
+      "type": "phase4_entertainment_expansion",
+      "description": "Phase 4 entertainment expansion - 14 high-value accounts including Justin Bieber (89.8M), Katy Perry (85.1M), Kim Kardashian (68.5M)",
+      "confidence": 1.0,
+      "method": "MCP Twitter API lookup",
+      "added_at": "2025-12-13T21:25:00Z",
+      "accounts_added": 14
+    },
+    {
+      "type": "phase4_eu_leaders_expansion",
+      "description": "Phase 4 EU business leaders expansion - 2 accounts: Thierry Breton (EU Commissioner), Martha Lane Fox (Lastminute.com). Excluded duplicates: Patrick Collison, Daniel Ek",
+      "confidence": 1.0,
+      "method": "MCP Twitter API lookup",
+      "added_at": "2025-12-13T21:25:00Z",
+      "accounts_added": 2
     }
   ]
 }
