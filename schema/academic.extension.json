@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://influx.local/schema/academic.extension.json",
+  "title": "Academic Researcher Extension",
+  "description": "Extension schema for academic researcher quality signals beyond standard BigV metrics.",
+  "type": "object",
+  "properties": {
+    "academic": {
+      "type": "object",
+      "properties": {
+        "h_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "H-index from Google Scholar or equivalent academic database.",
+          "examples": [15, 42, 3]
+        },
+        "publication_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of peer-reviewed publications in last 5 years.",
+          "examples": [12, 50, 1]
+        },
+        "citation_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total citation count for all publications.",
+          "examples": [500, 5000, 50]
+        },
+        "conferences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Top-tier conferences where author has published (e.g., NeurIPS, ICML, ICLR, CVPR, etc.).",
+          "examples": [["NeurIPS", "ICML", "ICLR"], ["CVPR", "ICCV"]]
+        },
+        "github_academic": {
+          "type": "object",
+          "properties": {
+            "repo_count": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Number of academic/research repositories on GitHub."
+            },
+            "total_stars": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Total stars across all academic repositories."
+            },
+            "notable_repos": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Names of notable academic repositories (e.g., famous research libraries, datasets).",
+              "examples": [["transformers", "diffusion-models"], ["pytorch-forecasting"]]
+            }
+          }
+        },
+        "institution": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Current or last known academic institution."
+            },
+            "type": {
+              "type": "string",
+              "enum": ["university", "research_lab", "institute", "company_research"],
+              "description": "Type of academic institution."
+            },
+            "rank": {
+              "type": "string",
+              "enum": ["professor", "associate_professor", "assistant_professor", "postdoc", "phd_student", "researcher", "scientist"],
+              "description": "Academic position or rank."
+            }
+          }
+        },
+        "field_of_study": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Primary research fields (e.g., Machine Learning, NLP, Computer Vision, etc.).",
+          "examples": [["Machine Learning", "NLP"], ["Computer Vision", "Robotics"]]
+        },
+        "phd_year": {
+          "type": "integer",
+          "minimum": 1950,
+          "maximum": 2030,
+          "description": "Year PhD was awarded (if applicable)."
+        }
+      },
+      "required": ["field_of_study"]
+    }
+  }
+}

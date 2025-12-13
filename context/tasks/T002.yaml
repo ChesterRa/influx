@@ -1,0 +1,21 @@
+id: T002
+name: 'T002: Climate-tech Domain Expansion'
+goal: Add 30-40 climate-tech accounts to increase domain representation from 2.4%
+  to 5%+
+status: done
+milestone: M1
+created_at: '2025-12-12T17:08:42.011455Z'
+updated_at: '2025-12-12T17:21:54.171317Z'
+steps:
+- id: S1
+  name: Harvest Climate-tech target accounts
+  acceptance: Successfully fetch 30+ accounts from climate tech sector
+  status: done
+- id: S2
+  name: Quality validation and deduplication
+  acceptance: All new accounts pass pipeline guard validation
+  status: pending
+- id: S3
+  name: Merge Climate-tech batch into main dataset
+  acceptance: Climate-tech representation reaches 5% of dataset
+  status: pending

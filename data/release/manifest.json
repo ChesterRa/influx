@@ -1,11 +1,12 @@
 {
-  "sha256": "6d9c64fc69c4acc7c63ecdf4fe47e582eb933c53ea71d418433061dea8b799e0",
-  "count": 493,
-  "timestamp": "2025-12-06T14:33:39Z",
-  "schema_version": "https://influx.local/schema/bigv.schema.json",
-  "score_version": "v2_activity_quality_relevance",
-  "score_formula": "activity(30%) + quality(50%) + relevance(20%)",
-  "score_note": "Batch merge in progress: cybersecurity_batch_20251206_hash_fixed.jsonl",
+  "count": 771,
+  "sha256": "bb157bae5fc9c88c1cd4cd963afed8e0c86a79406a4324c892ab223dcbaf2971",
+  "schema_version": "https://influx/local/schema/bigv.schema.json",
+  "timestamp": "2025-12-13T03:00:00Z",
+  "score_version": "v1.0",
+  "score_formula": "based_on_followers_count_and_verification",
+  "score_note": "Score 100 for >=10k followers or verified with >=3k",
   "source_file": "data/latest/latest.jsonl",
-  "sort_order": "followers_count:desc"
+  "sort_order": "followers_desc",
+  "quality_note": "Fixed all schema validation errors - pipeline should now pass"
 }

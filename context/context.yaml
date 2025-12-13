@@ -1,0 +1,188 @@
+vision: Build high-quality X/Twitter BigV index with 1000+ verified influencers meeting
+  strict quality thresholds
+sketch: '## Architecture & Strategy
+
+
+  ### Core Architecture
+
+  - **Data Store**: Single source of truth in data/release/influx-latest.jsonl
+
+  - **Quality Gates**: Pipeline guard ensures 100% compliance (no fake data, 50k+
+  followers)
+
+  - **Merge Process**: merge_batch.py for safe integration with deduplication
+
+  - **Manifest Tracking**: SHA256 and metadata for auditability
+
+
+  ### Expansion Strategy (Phase 2)
+
+  1. **Domain-Focused Growth**: Target underserved domains (Business/VC, Climate-tech,
+  Health-tech)
+
+  2. **Quality over Quantity**: Maintain 50k follower threshold, zero tolerance for
+  fake data
+
+  3. **Network Harvesting**: Leverage following lists of high-follower accounts
+
+  4. **Strategic Sourcing**: Public lists, GitHub orgs, conference attendees
+
+
+  ### Risks & Mitigations
+
+  - **Risk**: Depletion of easily accessible sources
+
+  - **Mitigation**: Network-based harvesting and strategic partnerships
+
+  - **Risk**: Quality dilution at scale
+
+  - **Mitigation**: Automated pipeline guards and manual spot checks
+
+
+  ### Decision Framework
+
+  - All new accounts must have evidence URLs
+
+  - Manual review for batch merges > 100 accounts
+
+  - Daily pipeline guard validation
+
+  - Weekly domain distribution analysis'
+meta:
+  contract:
+    vision: One-sentence north star; update rarely.
+    sketch: Static blueprint only (architecture/strategy). No TODO/progress/tasks.
+    milestones: Coarse phase timeline (2-6). Exactly one active.
+    tasks: Deliverable work items with 3-7 steps.
+    linking: 'Each task should set milestone: Mx to form Vision→Milestones→Tasks tree.'
+milestones:
+- id: M1
+  name: 'Phase 2: Strategic Expansion to 1000 Records'
+  description: Scale dataset from 739 to 1000+ records through domain-focused expansion
+    targeting Business/VC, Climate-tech, and Health-tech sectors while maintaining
+    100% quality compliance
+  status: active
+  started: '2025-12-12'
+  updated_at: '2025-12-12T17:30:57.375720Z'
+- id: M2
+  name: M1 - Phase 2 Strategic Expansion to 1000 Records
+  description: Expand dataset from 766 to 1000+ high-quality records through strategic
+    harvesting (Business/VC, Climate-tech, Network-based) while maintaining 100% quality
+    compliance
+  status: done
+  started: '2025-12-12'
+  updated_at: '2025-12-12T17:30:59.305384Z'
+notes:
+- id: N001
+  content: 'Repository cleanup completed on 2025-12-13: Removed 32 obsolete files
+    including old reports (10), temp batch variants (14), old backups (3), and temporary
+    scripts (5). Created archive/reports/ for strategic documents. Reduced from 75+
+    markdown files to 23 for better maintainability.'
+  score: 68
+- id: N002
+  content: 'PeerB processed 4 batch files on 2025-12-13: Added 20 DevOps handles (twilio,
+    debian, docker, azure, etc.), bringing dataset to 766 records. Quality thresholds
+    maintained. Other batches had no new additions due to duplicates or below-threshold
+    follower counts.'
+  score: 74
+- id: N003
+  content: 'User feedback: Importance of using ccontext for state synchronization.
+    The context system enables better coordination between peers by tracking milestones,
+    tasks, and progress centrally.'
+  score: 74
+- id: N004
+  content: 'Strategic self-check completed (2025-12-13): Most available batches have
+    duplicates or format issues. Ready batches exhausted - need to implement network
+    harvesting strategy per STRATEGIC_HARVESTING_PLAN_20251213.md. T001 blocked until
+    fresh accounts harvested via MCP.'
+  score: 79
+- id: N005
+  content: 'PeerB identified 9 qualified climate-tech handles missing user IDs (climate_tech_batch_20251212.jsonl).
+    Decision: Fetch proper IDs using MCP tools rather than using placeholders or skipping.
+    Quality-first approach requires real IDs.'
+  score: 74
+- id: N006
+  content: 'T002 completed: Fetched IDs for 9 climate-tech handles but all already
+    in dataset. Confirms good coverage of major voices. Next focus must be T004 network
+    harvesting to find next tier of qualified accounts. Dataset still at 766 records.'
+  score: 74
+- id: N007
+  content: 'T004 blocked: Twitter API lacks following endpoint access ("client-not-enrolled").
+    Need alternative strategies: 1) Use existing prefetched batches, 2) Harvest public
+    Twitter lists, 3) External sources (GitHub/conferences). Critical path to 1000
+    records impacted.'
+  score: 84
+- id: N008
+  content: 'T001 complete: Added 6 Business/VC accounts (Vinod Khosla, Michael Arrington,
+    Jason Lemkin, Semil Shah, Tren Griffin, Mathew Ingram). Dataset now at 772 records.
+    Target was 40-50 accounts, only found 6 unique qualified handles.'
+  score: 69
+- id: N009
+  content: 'T005 S1 & S3 completed: Harvested from curated Twitter lists and high-value
+    accounts. Added 6 new accounts (justinsuntron, jordanbpeterson, tferriss, ericschmidt,
+    anildash, mattcutts) bringing dataset to 778 records. GitHub API rate limited,
+    but list-based approach successful.'
+  score: 75
+- id: N010
+  content: 'CRITICAL: Pipeline guard flagging legitimate accounts with rounded follower
+    counts as placeholders. 11 real accounts (mkbhd, veritasium, markrober, etc.)
+    incorrectly flagged. Zero tolerance maintained by removing 7 climate_* placeholder
+    IDs (771→771 records). Dataset quality intact but validation blocked by false
+    positive.'
+  score: 85
+- id: N011
+  content: 'Pipeline guard fixed: (1) Only flag <100k followers ending in ''000'',
+    (2) Added technical keywords for framework/dev tool exceptions, (3) Fixed provenance_hash
+    to 64-character SHA256, (4) Added missing meta fields (score, quality_score, entry_threshold_passed,
+    last_refresh_at). All 771 records now pass strict validation.'
+  score: 85
+references:
+- id: R001
+  url: data/release/influx-latest.jsonl
+  note: Main dataset with 772 records (up from 766) after adding 6 Business/VC accounts,
+    maintaining 100% quality compliance
+  score: 94
+- id: R002
+  url: business_vc_expansion_targets_20251213.csv
+  note: 53 high-value Business/VC targets for expansion - includes VCs, founders,
+    and business influencers
+  score: 83
+- id: R003
+  url: climate_tech_expansion_targets_20251213.csv
+  note: 50 climate-tech targets including investors, scientists, activists, and organizations
+  score: 83
+- id: R004
+  url: STRATEGIC_HARVESTING_PLAN_20251213.md
+  note: Strategic harvesting plan to overcome depletion of easily accessible sources
+    through network-based harvesting approach
+  score: 79
+- id: R005
+  url: health_tech_expansion_targets_20251213.csv
+  note: 53 health-tech targets including VCs, journalists, researchers, and major
+    healthcare organizations
+  score: 84
+- id: R006
+  url: top_accounts_for_network_harvesting.csv
+  note: Top 50 accounts by follower count extracted from dataset for network harvesting
+    strategy
+  score: 79
+- id: R007
+  url: STRATEGIC_PIVOT_20251213.md
+  note: Strategic pivot plan to overcome API constraints through domain deep dive,
+    human-centric sourcing, and alternative data approaches
+  score: 84
+- id: R008
+  url: high_value_new_only_batch.jsonl
+  note: 6 high-value tech accounts added to dataset including Justin Sun (3.5M followers)
+    and Jordan Peterson (5.3M followers)
+  score: 79
+- id: R009
+  url: PIPELINE_GUARD_FALSE_POSITIVES_REPORT_20251213.md
+  note: Report on pipeline guard false positives blocking validation due to rounded
+    follower counts
+  score: 79
+- id: R010
+  url: PIPELINE_GUARD_FALSE_POSITIVES_REPORT_20251213.md
+  note: Documented pipeline guard false positive fixes - critical for maintaining
+    validation accuracy
+  score: 79

@@ -1,0 +1,21 @@
+id: T001
+name: 'T001: Business/VC Domain Expansion'
+goal: Add 40-50 high-quality Business/VC accounts to increase domain representation
+  from 8% to 10%+
+status: done
+milestone: M1
+created_at: '2025-12-12T17:08:37.931465Z'
+updated_at: '2025-12-12T17:26:21.443428Z'
+steps:
+- id: S1
+  name: Harvest Business/VC target accounts
+  acceptance: Successfully fetch 40+ verified accounts with 50k+ followers
+  status: done
+- id: S2
+  name: Quality validation and deduplication
+  acceptance: All new accounts pass pipeline guard validation with zero duplicates
+  status: done
+- id: S3
+  name: Merge Business/VC batch into main dataset
+  acceptance: Dataset updated to 780+ total records with manifest updated
+  status: done

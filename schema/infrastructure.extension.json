@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://influx.local/schema/infrastructure.extension.json",
+  "title": "Infrastructure Engineer Extension",
+  "description": "Extension schema for high-impact infrastructure creators where follower count alone doesn't reflect technical influence. Used for core maintainers of critical open-source infrastructure.",
+  "type": "object",
+  "properties": {
+    "infrastructure": {
+      "type": "object",
+      "properties": {
+        "exception_type": {
+          "type": "string",
+          "enum": ["core_maintainer", "project_creator", "cncf_toc", "sig_lead", "infrastructure_author"],
+          "description": "Type of infrastructure exception being granted."
+        },
+        "project_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names of infrastructure projects for which this person is recognized (e.g., Prometheus, Jaeger, Fluentd).",
+          "examples": [["Prometheus"], ["Jaeger", "OpenTelemetry"], ["Fluentd", "Fluent Bit"]]
+        },
+        "github_stats": {
+          "type": "object",
+          "properties": {
+            "notable_repos": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Names of notable GitHub repositories maintained or created."
+            },
+            "total_stars": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Total stars across all infrastructure repositories."
+            },
+            "contributions_rank": {
+              "type": "string",
+              "description": "Contribution ranking within the project (e.g., 'top 5 contributor')."
+            }
+          }
+        },
+        "cncf_role": {
+          "type": "object",
+          "properties": {
+            "toc_member": {
+              "type": "boolean",
+              "description": "Member of CNCF Technical Oversight Committee."
+            },
+            "sig_role": {
+              "type": "string",
+              "enum": ["chair", "co-chair", "lead", "tech_lead", "emitter", "reviewer"],
+              "description": "Role within CNCF Special Interest Group."
+            },
+            "sig_name": {
+              "type": "string",
+              "description": "Name of the SIG (e.g., SIG-Architecture, SIG-Network)."
+            }
+          }
+        },
+        "infrastructure_impact": {
+          "type": "object",
+          "properties": {
+            "adoption_level": {
+              "type": "string",
+              "enum": ["production", "enterprise", "standard", "emerging"],
+              "description": "Level of production adoption for their projects."
+            },
+            "ecosystem_size": {
+              "type": "string",
+              "description": "Size of the ecosystem around their projects (e.g., '10k+ companies using')."
+            },
+            "industry_recognition": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Industry recognition or awards for infrastructure contributions."
+            }
+          }
+        },
+        "exception_justification": {
+          "type": "string",
+          "minLength": 50,
+          "description": "Detailed justification for the threshold exception, citing specific technical impact beyond social media metrics."
+        }
+      },
+      "required": ["exception_type", "project_names", "exception_justification"]
+    }
+  }
+}
