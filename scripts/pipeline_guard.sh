@@ -183,17 +183,36 @@ blocked_institutional = []
 for item in data:
     handle = item.get('handle')
     is_official = item.get('is_official', False)
+    # Convert string to boolean if needed
+    if isinstance(is_official, str):
+        is_official = is_official.lower() == 'true'
+
     verified = item.get('verified', '')
     description = item.get('description', '').lower()
     topic_tags = item.get('topic_tags', [])
 
     # Check for official/brand language in description - comprehensive pattern matching
     institutional_keywords = [
-        'official', 'brand', 'corporate', 'company', 'enterprise', 'business',
+        'official', 'brand', 'corporate', 'company', 'enterprise',
         'organization', 'organisation', 'institute', 'institution', 'agency',
         'authority', 'foundation', 'association', 'group', 'team'
     ]
+    # Business keywords that are only problematic in certain contexts
+    business_keywords = ['business', 'startup', 'venture', 'entrepreneur']
+
     has_institutional_keyword = any(keyword in description for keyword in institutional_keywords)
+    has_business_keyword = any(keyword in description for keyword in business_keywords)
+
+    # Only flag business keywords if they're combined with institutional indicators
+    has_business_institutional = has_business_keyword and (
+        has_institutional_keyword or
+        'account' in description or
+        'handle' in description or
+        'profile' in description or
+        description.startswith('official') or
+        description.startswith('brand')
+    )
+
     # Also check if description explicitly mentions account type
     account_patterns = [
         r'\bofficial (account|handle|profile)\b',
@@ -204,7 +223,7 @@ for item in data:
     import re
     matches_pattern = any(re.search(pattern, description, re.IGNORECASE) for pattern in account_patterns)
 
-    if is_official or verified == 'org' or (has_institutional_keyword and matches_pattern):
+    if is_official or verified == 'org' or (has_institutional_keyword and matches_pattern) or has_business_institutional:
         # Check if this qualifies for technical corporate exception
         if not is_technical_corporate_account(handle, item.get('description', ''), topic_tags, item):
             blocked_institutional.append((handle, is_official, verified, item.get('description', '')[:50]))
