@@ -4,7 +4,7 @@ agents:
     Need to implement strategic pivot focus…
   updated_at: '2025-12-12T17:27:54.432722Z'
 - id: peer-b
-  status: 'Aligned with foreman brief: T002 climate-tech batch prepared, T005 alternative
-    sources research in progress. Dataset at…'
-  updated_at: '2025-12-12T17:31:43.899910Z'
+  status: Successfully added 2 accounts from network harvesting (mdo and BitcoinIsSaving).
+    Dataset at 773 records. Conference har…
+  updated_at: '2025-12-13T01:12:13.837436Z'
 heartbeat_timeout_seconds: 300

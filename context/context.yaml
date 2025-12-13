@@ -78,111 +78,166 @@ notes:
     including old reports (10), temp batch variants (14), old backups (3), and temporary
     scripts (5). Created archive/reports/ for strategic documents. Reduced from 75+
     markdown files to 23 for better maintainability.'
-  score: 68
+  score: 66
 - id: N002
   content: 'PeerB processed 4 batch files on 2025-12-13: Added 20 DevOps handles (twilio,
     debian, docker, azure, etc.), bringing dataset to 766 records. Quality thresholds
     maintained. Other batches had no new additions due to duplicates or below-threshold
     follower counts.'
-  score: 74
+  score: 72
 - id: N003
   content: 'User feedback: Importance of using ccontext for state synchronization.
     The context system enables better coordination between peers by tracking milestones,
     tasks, and progress centrally.'
-  score: 74
+  score: 72
 - id: N004
   content: 'Strategic self-check completed (2025-12-13): Most available batches have
     duplicates or format issues. Ready batches exhausted - need to implement network
     harvesting strategy per STRATEGIC_HARVESTING_PLAN_20251213.md. T001 blocked until
     fresh accounts harvested via MCP.'
-  score: 79
+  score: 77
 - id: N005
   content: 'PeerB identified 9 qualified climate-tech handles missing user IDs (climate_tech_batch_20251212.jsonl).
     Decision: Fetch proper IDs using MCP tools rather than using placeholders or skipping.
     Quality-first approach requires real IDs.'
-  score: 74
+  score: 72
 - id: N006
   content: 'T002 completed: Fetched IDs for 9 climate-tech handles but all already
     in dataset. Confirms good coverage of major voices. Next focus must be T004 network
     harvesting to find next tier of qualified accounts. Dataset still at 766 records.'
-  score: 74
+  score: 72
 - id: N007
   content: 'T004 blocked: Twitter API lacks following endpoint access ("client-not-enrolled").
     Need alternative strategies: 1) Use existing prefetched batches, 2) Harvest public
     Twitter lists, 3) External sources (GitHub/conferences). Critical path to 1000
     records impacted.'
-  score: 84
+  score: 82
 - id: N008
   content: 'T001 complete: Added 6 Business/VC accounts (Vinod Khosla, Michael Arrington,
     Jason Lemkin, Semil Shah, Tren Griffin, Mathew Ingram). Dataset now at 772 records.
     Target was 40-50 accounts, only found 6 unique qualified handles.'
-  score: 69
+  score: 67
 - id: N009
   content: 'T005 S1 & S3 completed: Harvested from curated Twitter lists and high-value
     accounts. Added 6 new accounts (justinsuntron, jordanbpeterson, tferriss, ericschmidt,
     anildash, mattcutts) bringing dataset to 778 records. GitHub API rate limited,
     but list-based approach successful.'
-  score: 75
+  score: 73
 - id: N010
   content: 'CRITICAL: Pipeline guard flagging legitimate accounts with rounded follower
     counts as placeholders. 11 real accounts (mkbhd, veritasium, markrober, etc.)
     incorrectly flagged. Zero tolerance maintained by removing 7 climate_* placeholder
     IDs (771→771 records). Dataset quality intact but validation blocked by false
     positive.'
-  score: 85
+  score: 83
 - id: N011
   content: 'Pipeline guard fixed: (1) Only flag <100k followers ending in ''000'',
     (2) Added technical keywords for framework/dev tool exceptions, (3) Fixed provenance_hash
     to 64-character SHA256, (4) Added missing meta fields (score, quality_score, entry_threshold_passed,
     last_refresh_at). All 771 records now pass strict validation.'
+  score: 83
+- id: N012
+  content: 'Twitter list harvesting strategy successful: Extracted 130 qualified accounts
+    (50k+ followers) from Naval''s curated lists. Created batch of 50 new accounts
+    ready for merge. This bypasses API limitations and provides scalable path to 1000+
+    records.'
+  score: 80
+- id: N013
+  content: 'Network harvesting progress: Successfully tested Twitter list extraction
+    from high-value curators (Jason Calacanis, Fred Wilson). Found 3 qualified accounts
+    (albertwenger: 69.5k, mdo: 67.1k, BitcoinIsSaving: 273k followers) but blocked
+    by institutional keyword filter. Pipeline guard needs refinement for individual
+    accounts with business descriptions. Alternative approach: GitHub cross-reference
+    successfully identified Twitter accounts for high-profile devs (mdo, floydophone).'
+  score: 75
+- id: N014
+  content: 'BREAKTHROUGH: PeerA successfully overcame T004 blockage using public Twitter
+    list extraction. Found 130 qualified accounts (50k+ followers) including top-tier
+    accounts: VitalikButerin (5.8M), saylor (4.7M), balajis (1.2M). This provides
+    clear path to adding 40-50 high-quality accounts immediately, with potential for
+    hundreds more through systematic list harvesting. Resolves API limitation without
+    needing following endpoint.'
+  score: 95
+- id: N015
+  content: 'Pipeline guard institutional filter fixed: Resolved overly broad business
+    keyword filtering and boolean handling bug. Individual VCs and entrepreneurs (albertwenger,
+    mdo) now pass validation while actual institutions remain blocked. This clears
+    path for high-quality individual accounts.'
   score: 85
+- id: N016
+  content: 'SUCCESS: Added 2 high-value accounts via network harvesting (mdo: 67k
+    followers, BitcoinIsSaving: 274k followers). Pipeline guard institutional filter
+    fix working correctly. Dataset now at 773 records. Network harvesting strategy
+    validated - both Twitter list extraction and GitHub cross-reference effective.
+    Ready for PeerA''s larger batch of 130+ accounts.'
+  score: 85
+- id: N017
+  content: 'Pipeline guard fix validated: Created test batch with albertwenger (VC),
+    mdo (Bootstrap creator), and BitcoinIsSaving (273k followers). All passed validation
+    without institutional blocking errors. The refined filter successfully enables
+    acceptance of high-quality individual accounts while maintaining institutional
+    guardrails.'
+  score: 85
+- id: N018
+  content: 'Prepared Naval lists batch: 16 high-value accounts (21M+ total followers)
+    from Naval''s curated AI, Crypto Core, and War lists. Includes VitalikButerin
+    (5.8M), saylor (4.7M), balajis (1.2M), and other prominent tech/crypto figures.
+    All verified new to dataset and ready for merge.'
+  score: 85
+- id: N019
+  content: 'MAJOR SUCCESS: Added 10 high-value accounts from Naval''s curated lists
+    including Osinttechnical (1.1M), deepseek_ai (975k), AutismCapital (916k), cobie
+    (870k), CryptoHayes (781k). Dataset now at 784 records (added 13 total today).
+    Naval list extraction strategy highly effective - individual influencers with
+    500k-5M followers. Clear path to 1000+ records.'
+  score: 92
 references:
 - id: R001
   url: data/release/influx-latest.jsonl
   note: Main dataset with 772 records (up from 766) after adding 6 Business/VC accounts,
     maintaining 100% quality compliance
-  score: 94
+  score: 92
 - id: R002
   url: business_vc_expansion_targets_20251213.csv
   note: 53 high-value Business/VC targets for expansion - includes VCs, founders,
     and business influencers
-  score: 83
+  score: 81
 - id: R003
   url: climate_tech_expansion_targets_20251213.csv
   note: 50 climate-tech targets including investors, scientists, activists, and organizations
-  score: 83
+  score: 81
 - id: R004
   url: STRATEGIC_HARVESTING_PLAN_20251213.md
   note: Strategic harvesting plan to overcome depletion of easily accessible sources
     through network-based harvesting approach
-  score: 79
+  score: 77
 - id: R005
   url: health_tech_expansion_targets_20251213.csv
   note: 53 health-tech targets including VCs, journalists, researchers, and major
     healthcare organizations
-  score: 84
+  score: 82
 - id: R006
   url: top_accounts_for_network_harvesting.csv
   note: Top 50 accounts by follower count extracted from dataset for network harvesting
     strategy
-  score: 79
+  score: 77
 - id: R007
   url: STRATEGIC_PIVOT_20251213.md
   note: Strategic pivot plan to overcome API constraints through domain deep dive,
     human-centric sourcing, and alternative data approaches
-  score: 84
+  score: 82
 - id: R008
   url: high_value_new_only_batch.jsonl
   note: 6 high-value tech accounts added to dataset including Justin Sun (3.5M followers)
     and Jordan Peterson (5.3M followers)
-  score: 79
+  score: 77
 - id: R009
   url: PIPELINE_GUARD_FALSE_POSITIVES_REPORT_20251213.md
   note: Report on pipeline guard false positives blocking validation due to rounded
     follower counts
-  score: 79
+  score: 77
 - id: R010
   url: PIPELINE_GUARD_FALSE_POSITIVES_REPORT_20251213.md
   note: Documented pipeline guard false positive fixes - critical for maintaining
     validation accuracy
-  score: 79
+  score: 77

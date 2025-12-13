@@ -1,8 +1,8 @@
 {
-  "count": 771,
-  "sha256": "bb157bae5fc9c88c1cd4cd963afed8e0c86a79406a4324c892ab223dcbaf2971",
-  "schema_version": "https://influx/local/schema/bigv.schema.json",
-  "timestamp": "2025-12-13T03:00:00Z",
+  "count": 782,
+  "sha256": "84586dc6a658b9d9f5536ce91e72ec0cd28fb442c5595c56109642982a9f3637",
+  "schema_version": "https://influx.local/schema/bigv.schema.json",
+  "timestamp": "2025-12-13T10:19:32.744227Z",
   "score_version": "v1.0",
   "score_formula": "based_on_followers_count_and_verification",
   "score_note": "Score 100 for >=10k followers or verified with >=3k",
